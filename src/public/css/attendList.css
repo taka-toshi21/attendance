@@ -1,0 +1,102 @@
+.attend-list__content {
+    width: 900px;
+    margin: 50px auto;
+}
+
+.attend-list__header {
+    margin-bottom: 30px;
+}
+
+.attend-list__header h2 {
+    margin: 0;
+    padding-left: 15px;
+    border-left: 8px solid #000;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.attend-list__month {
+    background: #fff;
+    border-radius: 8px;
+    padding: 18px 30px;
+    margin-bottom: 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.attend-list__month-btn {
+    text-decoration: none;
+    color: #777;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.attend-list__month-btn:hover {
+    color: #000;
+}
+
+.current-month {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.attend-list__table {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.attend-list__table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.attend-list__table thead th {
+    position: sticky;
+    top: 0;
+    background: #fff;
+    z-index: 10;
+
+    padding: 18px 10px;
+    text-align: center;
+    color: #666;
+    border-bottom: 2px solid #ddd;
+}
+
+.attend-list__table td {
+    padding: 18px 10px;
+    text-align: center;
+    color: #666;
+    font-size: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.attend-list__table tr:last-child td {
+    border-bottom: none;
+}
+
+.attend-list__table td a {
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.attend-list__table td a:hover {
+    text-decoration: underline;
+}
+
+.calendar-icon {
+    cursor: pointer;
+}
+
+.calendar-icon:hover {
+    opacity: 0.7;
+}

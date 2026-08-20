@@ -1,0 +1,144 @@
+.detail__content {
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.detail__header {
+    margin-bottom: 20px;
+}
+
+.detail__header h2 {
+    font-size: 30px;
+    font-weight: 700;
+    padding-left: 18px;
+    border-left: 8px solid #000;
+    line-height: 1.2;
+}
+
+.form__group {
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+fieldset {
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.form__group-cohesion {
+    display: flex;
+    align-items: center;
+    min-height: 70px;
+    border-bottom: 1px solid #ddd;
+}
+
+.form__group-title {
+    width: 220px;
+    padding-left: 60px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #666;
+}
+
+.form__group-content {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding: 20px 60px 20px 60px;
+}
+
+.form__input-text span {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.form__input-time input {
+    width: 110px;
+    height: 36px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    background: #fff;
+}
+
+.form__input-display {
+    width: 110px;
+    height: 36px;
+    border-radius: 4px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 700;
+    background: #fff;
+}
+
+.form__input-joint span {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.form__input-textarea {
+    width: 100%;
+}
+
+.form__input-textarea textarea {
+    width: 360px;
+    height: 80px;
+    padding: 12px;
+    font-size: 18px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    resize: none;
+}
+
+.form__textarea-display{
+    width: 360px;
+    height: 80px;
+    padding: 12px;
+    font-size: 18px;
+    font-weight: 700;
+    border-radius: 4px;
+    resize: none;
+}
+
+.form__button {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 40px;
+}
+
+.form__button-submit {
+    width: 130px;
+    height: 50px;
+    border: none;
+    border-radius: 6px;
+    background: #000;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.form__button-submit:hover {
+    opacity: 0.9;
+}
+
+.form__button-done {
+    width: 130px;
+    height: 50px;
+    border: none;
+    border-radius: 6px;
+    background-color: #6c6c6c;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.form__button-done:disabled {
+    cursor: not-allowed;
+}

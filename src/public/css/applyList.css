@@ -1,0 +1,97 @@
+.apply-list__content {
+    width: 920px;
+    margin: 50px auto;
+}
+
+.apply-list__header {
+    margin-bottom: 30px;
+}
+
+.apply-list__header h2 {
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    margin: 0;
+}
+
+.apply-list__header h2::before {
+    content: "";
+    width: 8px;
+    height: 45px;
+    background: #000;
+    margin-right: 20px;
+}
+
+.apply-list__tab {
+    display: flex;
+    border-bottom: 1px solid #333;
+    margin-bottom: 30px;
+}
+
+.apply-list__tab a {
+    text-decoration: none;
+    color: #555;
+    padding: 0 80px 15px;
+    font-size: 16px;
+    font-weight: bold;
+    position: relative;
+}
+
+.apply-list__tab a.active {
+    color: #000;
+}
+
+.apply-list__tab a.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 3px;
+    background: #000;
+}
+
+.apply-unapproved__table {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.08);
+}
+
+.apply-unapproved__table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.apply-unapproved__table thead {
+    background: #fff;
+}
+
+.apply-unapproved__table th,
+.apply-unapproved__table td {
+    padding: 18px 20px;
+    text-align: center;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 15px;
+    color: #666;
+}
+
+.apply-unapproved__table th {
+    font-weight: bold;
+    color: #555;
+}
+
+.apply-unapproved__table tbody tr:hover {
+    background: #fafafa;
+}
+
+.apply-unapproved__table td:last-child a {
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.apply-unapproved__table td:last-child a:hover {
+    text-decoration: underline;
+}

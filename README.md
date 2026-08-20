@@ -23,4 +23,4 @@
 - nginx 1.21.1
 
 ## ER図
-<img width="1551" height="772" alt="attendance-er" src="./attendance.drawio.png"/>
+![attendance-er](./attendance.drawio.png)
